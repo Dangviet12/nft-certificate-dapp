@@ -1,0 +1,21 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Build
+dist/
+build/
+
+# Hardhat
+artifacts/
+cache/
+
+# OS
+.DS_Store
+Thumbs.db
